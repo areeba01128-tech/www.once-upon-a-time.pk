@@ -14,10 +14,10 @@ const products = [
   ["j3","Layered necklace","NECKLACES","jewellery","https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=85"],
   ["j4","Everyday accessories","ACCESSORIES","jewellery","https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=85"],
 
-  ["b1","Volume mascara","EYE MAKEUP","beauty","https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=85"],
-  ["b2","Everyday lipsticks","LIP COLOUR","beauty","https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=85"],
-  ["b3","Eyeshadow palette","EYESHADOW","beauty","https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=85"],
-  ["b4","Beauty blender set","BEAUTY TOOLS","beauty","https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=85"],
+  ["b1","Volume mascara","EYE MAKEUP","beauty","mascara..jpeg"],
+  ["b2","Everyday lipsticks","LIP COLOUR", "beauty,"lipstick..jpeg"],
+  ["b3","Eyeshadow palette","EYESHADOW","beauty","pallette..jpeg"],
+  ["b4","Beauty blender set","BEAUTY TOOLS","beauty","blender..jpeg"],
 
   ["c1","Multipurpose cleaner","CLEANING LIQUID","cleaning","https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=700&q=85"],
   ["c2","Laundry detergent","LAUNDRY CARE","cleaning","https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=700&q=85"],
