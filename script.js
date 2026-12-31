@@ -36,7 +36,7 @@ const products = [
 
   ["h1","Kitchen utensil set","KITCHEN","household","https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=85"],
   ["h2","Storage containers","STORAGE","household","https://images.unsplash.com/photo-1603199506016-b9a594b593c0?auto=format&fit=crop&w=700&q=85"],
-  ["h3","Mugs & drinkware","HOME ESSENTIALS","household","https://images.unsplash.com/photo-1514228742587-6b1558f0f1e4?auto=format&fit=crop&w=700&q=85"],
+  ["h3","Mugs & drinkware","HOME ESSENTIALS","household","https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=85"],
   ["h4","Organisers & baskets","ORGANISATION","household","https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=85"]
 ].map(([id,name,tag,category,img])=>({id,name,tag,category,img}));
 
