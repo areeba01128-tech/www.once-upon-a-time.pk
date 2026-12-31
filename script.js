@@ -14,10 +14,12 @@ const products = [
   ["j3","Layered necklace","NECKLACES","jewellery","https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=85"],
   ["j4","Everyday accessories","ACCESSORIES","jewellery","https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=85"],
 
-  ["b1","Volume mascara","EYE MAKEUP","beauty","mascara..jpeg"],
-  ["b2","Everyday lipsticks","LIP COLOUR", "beauty,"lipstick..jpeg"],
-  ["b3","Eyeshadow palette","EYESHADOW","beauty","pallette..jpeg"],
-  ["b4","Beauty blender set","BEAUTY TOOLS","beauty","blender..jpeg"],
+  
+  ["b1","Volume mascara","EYE MAKEUP","beauty","mascara.jpg"],
+  ["b2","Everyday lipsticks","LIP COLOUR","beauty","lipsticks.jpg"],
+  ["b3","Eyeshadow palette","EYESHADOW","beauty","eyeshadow.jpg"],
+  ["b4","Beauty blender set","BEAUTY TOOLS","beauty","beauty-blender.jpg"],
+
 
   ["c1","Multipurpose cleaner","CLEANING LIQUID","cleaning","https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=700&q=85"],
   ["c2","Laundry detergent","LAUNDRY CARE","cleaning","https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=700&q=85"],
