@@ -14,7 +14,7 @@ const products = [
   ["j3","Layered necklace","NECKLACES","jewellery","https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=85"],
   ["j4","Everyday accessories","ACCESSORIES","jewellery","https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=85"],
 
-  ["b1","Volume mascara","EYE MAKEUP","beauty","https://images.unsplash.com/photo-1631214540242-9c0f9e3f8e9d?auto=format&fit=crop&w=700&q=85"],
+  ["b1","Volume mascara","EYE MAKEUP","beauty","https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=85"],
   ["b2","Everyday lipsticks","LIP COLOUR","beauty","https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=85"],
   ["b3","Eyeshadow palette","EYESHADOW","beauty","https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=85"],
   ["b4","Beauty blender set","BEAUTY TOOLS","beauty","https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=85"],
@@ -29,14 +29,14 @@ const products = [
   ["g3","Decorative candles","HOME DECOR","gifts","https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=85"],
   ["g4","Decor accents","DECORATIVE FINDS","gifts","https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=700&q=85"],
 
-  ["s1","Chocolate treats","CHOCOLATES","snacks","https://images.unsplash.com/photo-1548907040-4d42a8c3b2f2?auto=format&fit=crop&w=700&q=85"],
+  ["s1","Chocolate treats","CHOCOLATES","snacks","https://images.unsplash.com/photo-1549007953-2f2dc0b24019?auto=format&fit=crop&w=700&q=85"],
   ["s2","Assorted candies","CANDIES","snacks","https://images.unsplash.com/photo-1581798459219-318e76aecc7b?auto=format&fit=crop&w=700&q=85"],
   ["s3","Crisps & savoury snacks","SNACKS","snacks","https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=700&q=85"],
   ["s4","Biscuits & cookies","BISCUITS","snacks","https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85"],
 
   ["h1","Kitchen utensil set","KITCHEN","household","https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=85"],
   ["h2","Storage containers","STORAGE","household","https://images.unsplash.com/photo-1603199506016-b9a594b593c0?auto=format&fit=crop&w=700&q=85"],
-  ["h3","Mugs & drinkware","HOME ESSENTIALS","household","https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=85"],
+  ["h3","Mugs & drinkware","HOME ESSENTIALS","household","https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=85"],
   ["h4","Organisers & baskets","ORGANISATION","household","https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=85"]
 ].map(([id,name,tag,category,img])=>({id,name,tag,category,img}));
 
