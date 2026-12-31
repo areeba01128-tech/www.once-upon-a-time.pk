@@ -615,6 +615,44 @@ document.addEventListener("DOMContentLoaded", () => {
     year.textContent = new Date().getFullYear();
   }
 
+// MAKEUP & BEAUTY
+
+{
+  id: 4,
+  name: "Luxury Lipstick",
+  category: "beauty",
+  price: 500,
+  image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600&auto=format&fit=crop",
+  description: "Beautiful lipstick shades for every occasion."
+},
+
+{
+  id: 5,
+  name: "Eyeshadow Palette",
+  category: "beauty",
+  price: 850,
+  image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600&auto=format&fit=crop",
+  description: "A gorgeous collection of eyeshadow shades."
+},
+
+{
+  id: 6,
+  name: "Beauty Blender",
+  category: "beauty",
+  price: 250,
+  image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&auto=format&fit=crop",
+  description: "Soft makeup blending accessories."
+},
+
+{
+  id: 19,
+  name: "Volume Mascara",
+  category: "beauty",
+  price: 450,
+  image: "https://images.unsplash.com/photo-1631214540553-ff044a2ffb2e?w=600&auto=format&fit=crop",
+  description: "An essential beauty product for your makeup collection."
+},
+
   // INITIAL DISPLAY
   renderCategories();
   renderProducts();
